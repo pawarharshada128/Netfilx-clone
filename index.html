@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netflix Clone</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+  <!-- main SECTION -->
+  <div class="main">
+    <!-- NAVBAR -->
+    <div class="nav">
+      <img src="netfilx-logo1.png" alt="Netflix Logo" />
+
+     <div class="lang">
+  <div class="dropbtn1">
+    <i class="fa-solid fa-language"></i>
+    <span id="selectedLang">English</span>
+  </div>
+
+  <div class="dropdown-content1">
+   
+    <div onclick="selectLang(this)">English</div>
+    <div onclick="selectLang(this)">Hindi</div>
+  </div>
+</div>
+      <button class="signin">Sign In</button>
+    </div>
+
+    <!-- Home CONTENT -->
+    <div class="home">
+      <div class="text">
+        <h1>Unlimited movies, shows, and more</h1>
+        <h2>Starts at ₹149. Cancel at any time.</h2>
+        <p>
+          Ready to watch? Enter your email to create or restart your
+          membership.
+        </p>
+     
+
+      <div class="b">
+        <input type="email" id="texttype" placeholder="Email address" />
+        <button>Get Started ❯</button>
+      </div>
+    </div>
+  </div>
+ </div>
+  <!-- TRENDING pictures  SECTION -->
+  <div class="main2">
+    <h1 class="trend-title">Trending Now</h1>
+
+    <div class="boxs">
+      <div class="box">
+        <span class="rank">1</span>
+        <img
+          src="https://www.tallengestore.com/cdn/shop/products/Padmaavat-DeepikaPadukone-BollywoodHindiMoviePosters_d3b7c5c9-ff30-4a10-8a86-ccb43a160678.jpg" />
+      </div>
+
+      <div class="box">
+        <span class="rank">2</span>
+        <img src="https://media-cache.cinematerial.com/p/500x/dddxsrkw/chhaava-indian-movie-poster.jpg" />
+      </div>
+
+      <div class="box">
+        <span class="rank">3</span>
+        <img src="https://i.pinimg.com/736x/77/a4/2c/77a42c5d1a25856535d2e8d3cebe4f60.jpg" />
+      </div>
+
+      <div class="box">
+        <span class="rank">4</span>
+        <img src="https://images.filmibeat.com/ph-big/2025/07/war-21753707876_0.jpg" />
+      </div>
+
+      <div class="box">
+        <span class="rank">5</span>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1PAQo7aMlKoBvRgLqRVxsXM5ANDIqbauDhw&s" />
+      </div>
+      <div class="box">
+        <span class="rank">6</span>
+        <img
+          src="https://www.tallengestore.com/cdn/shop/products/Padmaavat-DeepikaPadukone-BollywoodHindiMoviePosters_d3b7c5c9-ff30-4a10-8a86-ccb43a160678.jpg" />
+      </div>
+
+      <div class="box">
+        <span class="rank">7</span>
+        <img src="https://media-cache.cinematerial.com/p/500x/dddxsrkw/chhaava-indian-movie-poster.jpg" />
+      </div>
+
+      <div class="box">
+        <span class="rank">8</span>
+        <img src="https://i.pinimg.com/736x/77/a4/2c/77a42c5d1a25856535d2e8d3cebe4f60.jpg" />
+      </div>
+
+      <div class="box">
+        <span class="rank">9</span>
+        <img src="https://images.filmibeat.com/ph-big/2025/07/war-21753707876_0.jpg" />
+      </div>
+
+      <div class="box">
+        <span class="rank">10</span>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1PAQo7aMlKoBvRgLqRVxsXM5ANDIqbauDhw&s" />
+      </div>
+    </div>
+ 
+   <!-- Reasons  section-->
+    <p class="heading" id="reasonsheading">More reasons to join</p>
+    <div class="reasons">
+      <div class="con" id="tv">
+        <h2>Enjoy on your TV</h2>
+        <p>
+          Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray
+          players and more.
+        </p>
+        <img src="TV.png" />
+      </div>
+      <div class="con" id="arrow">
+        <h2>Download your shows to watch offline</h2>
+        <p>Save your favourites easily and always have something to watch.</p>
+        <img src="arrow.png" />
+      </div>
+      <div class="con" id="">
+        <h2>Watch everywhere</h2>
+        <p>
+          Stream unlimited movies and TV shows on your phone, tablet, laptop,
+          and TV.
+        </p>
+        <img src="tele.png" />
+      </div>
+      <div class="con">
+        <h2>Create profiles for kids</h2>
+        <p>
+          Send kids on adventures with their favourite characters in a space
+          made just for them — free with your membership.
+        </p>
+        <img src="smile.png" />
+      </div>
+  </div>
+
+      <!-- Quetion section-->
+      <div class="con1">
+        <p class="heading">Frequently Asked Questions</p>
+     
+          <div class="Que"><p>What is Netfilx?</p><h1>+</h1></div>
+          <div class="Que"><p>How much dose Netfilx cost?</p><h1>+</h1></div>
+          <div class="Que"><p>Where can I watch? </p><h1>+</h1></div>
+          <div class="Que"><p>How do I cancel? </p><h1>+</h1></div>
+          <div class="Que"><p>What can I watch on Netfilx?  </p><h1>+</h1></div>
+          <div class="Que"><p>Is Netfilx good for kids? </p><h1>+</h1></div>
+        </div>
+
+
+        <p id="seclogin" >Ready to watch? Enter your email to create or restart your membership.</p>
+
+         <div class="b2">
+        <input type="email" id="texttype" placeholder="Email address" />
+        <button>Get Started ❯</button>
+      </div>
+      <p id="call">Questions? Call 000-800-919-1743</p>
+<div class="footer-grid">
+
+  <!-- Row 1 (Headings) -->
+  
+   <div><u>FAQ</u></div>
+<div><u>Help Centre</u></div>
+<div><u>Account</u></div>
+<div><u>Media Centre</u></div>
+
+<!-- Row 2 -->
+<div><u>Investor Relations</u></div>
+<div><u>Jobs</u></div>
+<div><u>Ways To Watch</u></div>
+<div><u>Terms of Use</u></div>
+
+<!-- Row 3 -->
+<div><u>Privacy</u></div>
+<div><u>Cookie Preferences</u></div>
+<div><u>Corporate Information</u></div>
+<div><u>Contact Us</u></div>
+
+<!-- Row 4 -->
+<div><u>Speed Test</u></div>
+<div><u>Legal Notices</u></div>
+<div><u>Only on Netflix</u></div>
+
+
+</div>
+
+<div class="dropdown">
+  <div class="dropbtn">
+    <i class="fa-solid fa-language"></i>
+    <span id="selectedLang">English</span>
+  </div>
+
+  <div class="dropdown-content">
+    <div onclick="selectLang(this)">Marathi</div>
+    <div onclick="selectLang(this)">English</div>
+    <div onclick="selectLang(this)">Hindi</div>
+  </div>
+</div>
+
+      <p id="call" >Netflix India</p>
+     <p id="call"  style="margin-top: 17px;" >
+      This page is protected by Google reCAPTCHA to ensure you're not a bot.<a href="Learn more.">Learn more.</a> 
+     </p>
+      </div>
+      
+
+      <div style="height: 120px;">
+
+      </div>
+  </body>
+</html>
